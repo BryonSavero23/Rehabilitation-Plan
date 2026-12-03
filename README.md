@@ -1,4 +1,11 @@
-# Personalized Rehabilitation Plans (PRP)
+<h1 align="center">🦾 Personalized Rehabilitation Plans (PRP)</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-mobile-02569B?logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Firebase-Firestore-FFCA28?logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/scikit--learn-Decision%20Trees%20%C2%B7%20Random%20Forests-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Python-ML%20training-3776AB?logo=python&logoColor=white" alt="Python">
+</p>
 
 A mobile application for creating personalized rehabilitation plans using Flutter and machine learning. The app focuses on upper and lower limb rehabilitation, providing tailored exercises and adaptive plans based on user feedback and progress.
 
@@ -35,8 +42,8 @@ personalized_rehabilitation_plans/
 
 1. Clone the repository:
    ```
-   git clone [repository-url]
-   cd personalized_rehabilitation_plans
+   git clone https://github.com/BryonSavero23/Rehabilitation-Plan.git
+   cd Rehabilitation-Plan
    ```
 
 2. Create a Firebase project:
